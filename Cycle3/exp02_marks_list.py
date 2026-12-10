@@ -1,0 +1,10 @@
+marks = [85, 90, 75, 60, 95]
+print("Student Marks:", marks)
+print("Highest Mark:", max(marks))
+print("Lowest Mark:", min(marks))
+average = sum(marks) / len(marks)
+print("Average Mark:", average)
+marks.append(80)
+print("After Adding a Mark:", marks)
+marks.remove(60)
+print("After Removing a Mark:", marks)
