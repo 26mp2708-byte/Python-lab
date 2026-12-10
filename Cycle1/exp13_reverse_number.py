@@ -1,0 +1,7 @@
+num = int(input("Enter the number: "))
+reverse = 0
+while (num > 0):
+    last = num % 10
+    reverse = reverse * 10 + last
+    num = num // 10
+print("reversed number:", reverse)
